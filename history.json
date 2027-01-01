@@ -698,5 +698,12 @@
     "easy": 8,
     "medium": 14,
     "hard": 6
+  },
+  {
+    "date": "2027-01-01",
+    "solved": 28,
+    "easy": 8,
+    "medium": 14,
+    "hard": 6
   }
 ]
